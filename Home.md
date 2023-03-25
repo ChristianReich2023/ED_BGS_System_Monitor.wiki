@@ -1,4 +1,4 @@
-## Welcome to the ED_BGS_System_Monitor wiki!
+## Welcome to the ED_BGS_System_Monitor wiki
 
 The ED BGS Systems Monitor is a tool designed for players of the video game Elite Dangerous. The bot can monitor a list of systems and generate four reports that show the state and influence of factions in those systems. In addition, the bot has additional commands that can be helpful for players who are interested in the Background Simulation (BGS) of the game.
 
